@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-04T11:13:15.234Z",
+  "updated": "2026-12-04T15:19:41.744Z",
   "play": {
     "dns": [
       "http://trspeed.online:80",
@@ -11,6 +11,8 @@
     "epg": [
       "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml"
     ],
-    "update": null
+    "update": null,
+    "tmdb": "https://www.themoviedb.org/u/josemarcionscmto3754",
+    "omdb": "http://www.omdbapi.com/?i=tt3896198&apikey=1bd65952"
   }
 }
