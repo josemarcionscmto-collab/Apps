@@ -1,11 +1,16 @@
 {
   "v": 1,
-  "updated": "2026-12-04T00:00:00Z",
+  "updated": "2026-12-04T11:13:15.234Z",
   "play": {
-    "dns": ["http://trspeed.online:80", "http://listaprime.org"],
+    "dns": [
+      "http://trspeed.online:80",
+      "http://listaprime.org"
+    ],
     "force": null,
     "msg": "",
-    "epg": ["https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml"],
+    "epg": [
+      "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml"
+    ],
     "update": null
   }
 }
