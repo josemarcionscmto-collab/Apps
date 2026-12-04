@@ -14,6 +14,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Abrir o projeto
+        run: |
+          base64 -d projeto.b64.txt > projeto.zip
+          unzip -q -o projeto.zip -d proj
+          pip install pillow -q
+          python3 proj/tools/icons.py proj
+          ls proj
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -23,7 +31,7 @@ jobs:
         with:
           gradle-version: "8.9"
 
-      - name: Preparar chave de assinatura (se existir)
+      - name: Preparar chave de assinatura
         env:
           KS_B64: ${{ secrets.KEYSTORE_B64 }}
         run: |
@@ -36,6 +44,7 @@ jobs:
           fi
 
       - name: Compilar
+        working-directory: proj
         env:
           KS_PASS: ${{ secrets.KS_PASS }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
@@ -43,7 +52,7 @@ jobs:
         run: gradle assembleRelease --no-daemon --stacktrace
 
       - name: Renomear APK
-        run: cp app/build/outputs/apk/release/app-release.apk JMG-Plus-Stream.apk
+        run: cp proj/app/build/outputs/apk/release/app-release.apk JMG-Plus-Stream.apk
 
       - uses: actions/upload-artifact@v4
         with:
