@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-05T02:46:18.825Z",
+  "updated": "2026-12-05T02:55:13.957Z",
   "play": {
     "dns": [
       "http://trspeed.online:80",
@@ -12,7 +12,7 @@
       "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml"
     ],
     "update": {
-      "code": 7,
+      "code": 9,
       "url": "https://github.com/josemarcionscmto-collab/Apps/releases/download/app-latest/JMG-Plus-Stream.apk",
       "notes": "Baixe aqui seu apk e atualize!!!"
     },
