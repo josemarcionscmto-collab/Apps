@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-24T12:40:23.923Z",
+  "updated": "2026-12-30T15:46:59.602Z",
   "play": {
     "dns": [
       "http://trspeed.online:80",
@@ -13,9 +13,9 @@
       "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml"
     ],
     "update": {
-      "code": 38,
+      "code": 39,
       "url": "https://github.com/josemarcionscmto-collab/Apps/releases/download/app-latest/JMG-Plus-Stream.apk",
-      "notes": "Novidades da versão: Guia EPG removido, EPG incluso na opção TV com funcionalidades"
+      "notes": "Novidades da versão: Diversas melhorias visuais"
     },
     "tmdb": "351b4b0bea2c4d7941c107ea0e63e070",
     "omdb": "1bd65952"
