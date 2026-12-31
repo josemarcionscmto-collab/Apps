@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-30T19:09:34.490Z",
+  "updated": "2026-12-31T07:50:31.662Z",
   "play": {
     "dns": [
       "http://trspeed.online:80",
@@ -13,9 +13,9 @@
       "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml"
     ],
     "update": {
-      "code": 40,
+      "code": 41,
       "url": "https://github.com/josemarcionscmto-collab/Apps/releases/download/app-latest/JMG-Plus-Stream.apk",
-      "notes": "Novidades da versão: Diversas melhorias visuais"
+      "notes": "Novidades da versão: Reorganização dos conteúdos do perfil \"KIDS\""
     },
     "tmdb": "351b4b0bea2c4d7941c107ea0e63e070",
     "omdb": "1bd65952"
